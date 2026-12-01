@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+<meta name="theme-color" content="#0b0f15" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<title>Passing Summer</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div id="stage">
+  <div id="frame">
+    <canvas id="game" width="384" height="216"></canvas>
+    <div id="ui">
+
+      <div id="hud" class="hidden"><span id="objtext"></span></div>
+      <div id="prompt" class="hidden"><b>E</b><span id="promptText"></span></div>
+
+      <div id="dialogue" class="hidden">
+        <div id="dname"></div>
+        <div id="dtext"></div>
+        <div id="dhint">▼</div>
+      </div>
+
+      <div id="phone" class="hidden">
+        <div class="phone-top">
+          <span class="dot"></span><span id="phoneTitle">Messages</span><span class="clock" id="phoneClock">8:12</span>
+        </div>
+        <div id="phoneBody"></div>
+        <div id="phoneHint">space</div>
+      </div>
+
+      <div id="card" class="hidden">
+        <div id="cardBig"></div>
+        <div id="cardSmall"></div>
+      </div>
+
+      <div id="title" class="screen">
+        <div class="title-wrap">
+          <div class="title-sub">one last summer</div>
+          <h1>PASSING<br />SUMMER</h1>
+          <p class="title-desc">Noah has two months left in the town that raised him.<br />None of his friends know yet.</p>
+          <button id="startBtn">Begin</button>
+          <p class="controls"><span class="kb">WASD or arrow keys to walk &nbsp;·&nbsp; E / space to talk and examine &nbsp;·&nbsp; shift to run</span><span class="tc">joystick to walk &nbsp;·&nbsp; tap <b>E</b> to talk and examine</span></p>
+        </div>
+      </div>
+
+      <div id="credits" class="hidden"></div>
+      <div id="flash"></div>
+
+      <button id="fsBtn" aria-label="Toggle fullscreen" title="Fullscreen">
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 9V4h5M20 15v5h-5M20 9V4h-5M4 15v5h5"/>
+        </svg>
+      </button>
+
+      <div id="touch">
+        <div id="stick" aria-label="Move"><div id="knob"></div></div>
+        <button id="btnA" aria-label="Interact">E<small>talk</small></button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script src="js/art.js"></script>
+<script src="js/maps.js"></script>
+<script src="js/game.js"></script>
+<script src="js/story.js"></script>
+<script>window.START();</script>
+</body>
+</html>
